@@ -1,0 +1,18 @@
+[package]
+name = "tests"
+version = "0.0.1"
+edition = "2021"
+
+[dependencies]
+cucumber = { workspace = true }
+futures = { workspace = true }
+anyhow = { workspace = true }
+tokio = { workspace = true }
+
+rstrong_lib = { workspace = true }
+parser = { workspace = true }
+enlatdef_lexer = { workspace = true }
+
+[[test]]
+name = "features" # this should be the same as the filename of your test target
+harness = false   # allows Cucumber to print output instead of libtes#![feature(test)]
